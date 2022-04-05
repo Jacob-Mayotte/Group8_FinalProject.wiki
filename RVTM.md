@@ -1,1 +1,1 @@
-# Below is the requirements for the project, followed by a test video. Each video is proving complete functionality. 
+# Below is the requirements for the project, followed by a test video. Each video is proving that the requirements are met.
