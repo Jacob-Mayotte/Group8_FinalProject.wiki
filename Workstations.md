@@ -3,13 +3,13 @@
 - IP Address: 172.16.1.100
 - Subnet: 255.255.255.0
 - Gateway: 172.16.1.2
-- Hostname: dc01-final
+- Hostname: wks01-final
 # w2: 
 - Second Workstation
 - IP Address: 172.16.1.101
 - Subnet: 255.255.255.0
 - Gateway: 172.16.1.2
-- Hostname: dc01-final
+- Hostname: wks02-final
 # **Workstations**
 
 1. Wire workstation so that the network adapter in on the LAN.
