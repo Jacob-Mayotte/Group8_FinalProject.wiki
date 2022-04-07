@@ -28,7 +28,32 @@ DC 1:
 
 3. Utilize sconfig to add the appropriate configurations for the box which can be found here: [Configs for DC's](https://github.com/Jacob-Mayotte/Group8_FinalProject/wiki/Domain-Controllers)
 
-4.  Change computer 
+4. Change computer's name appropriately 
+
+5. Now to install AD Domain services as well as the AD Forest. Launch PowerShell into the command line and then use PowerShell to run: 
+
+#Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+
+#Install-ADDSForest -DomainName final.local
+
+6. Follow the prompts that are returned after running the commands above. If successful the server will be restarted once finished. 
+
+7. Go to MGMT01 and create domains users and admins for our domain! DC1 should be finished and functioning
+
+DC 2: 
+
+1. Follow the same steps above and once you are at sconfig be mindful of: 
+
+The DNS server should end in .13 not .12 which reflects back to DC02-finals IP address. 
+
+2. Once  you exit sconfig you should run the following in PowerShell: 
+#Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+
+3. Now to implement redundancy: 
+#Install-ADDSDomainController -DomainName "final.local" -credential $(Credential of admin user account)
+
+A window will appear requesting you to reply with the domain's admins credentials. Enter the admin password for DC2 and then press Y for Yes. If this is successfully performed you should have redundant AD services. 
+
 
 # **Server Manager (MGMT)**
 
