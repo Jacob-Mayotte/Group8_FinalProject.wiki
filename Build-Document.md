@@ -20,6 +20,15 @@ This page will include the build for each system that was configured so far.
 
 7.Set primary DNS to 8.8.8.8 and make sure to uncheck the box for "Block RFC1918 Private Networks"
 
+# **Workstations**
+
+1. Wire workstation so that the network adapter in on the LAN.
+
+2. After booting up, set hostname to wks** (Whichever number the workstation is, use an 0 before the number if under 10)
+
+3. Use the "Network and Sharing Center" under the control panel to set the IPv4 address of the system. (We used .100 .101 etc)
+
+
 # **Domain Controllers**
 DC 1: 
 1. Wire appropriately in VSphere (Follow step 1 of FW)
