@@ -19,3 +19,11 @@ This page will include the build for each system that was configured so far.
 6.Set hostname to fw01-final and domain to final.local
 
 7.Set primary DNS to 8.8.8.8 and make sure to uncheck the box for "Block RFC1918 Private Networks"
+
+# **Domain Controllers**
+DC 1: 
+1. Wire appropriately in VSphere (Follow step 1 of FW)
+
+2.Required to change admin password when initially starting dc1. 
+
+3. Utilize sconfig to add the appropriate configurations for the box which can be found here: [Configs for DC's](https://github.com/Jacob-Mayotte/Group8_FinalProject/wiki/Domain-Controllers)
