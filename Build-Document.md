@@ -24,6 +24,8 @@ This page will include the build for each system that was configured so far.
 DC 1: 
 1. Wire appropriately in VSphere (Follow step 1 of FW)
 
-2.Required to change admin password when initially starting dc1. 
+2. Required to change admin password when initially starting dc1. 
 
 3. Utilize sconfig to add the appropriate configurations for the box which can be found here: [Configs for DC's](https://github.com/Jacob-Mayotte/Group8_FinalProject/wiki/Domain-Controllers)
+
+4.  Change computer 
