@@ -30,7 +30,7 @@ DC 1:
 
 4.  Change computer 
 
-# **Server Manager:**
+# **Server Manager (MGMT)**
 
 1. Once you log in to the server manager open command prompt and run sconfig
 
