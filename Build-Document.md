@@ -1,7 +1,8 @@
 This page will include the build for each system that was configured so far.
 
 
-Firewall
+
+**Firewall**
 
 1.Wire firewall so that Network Adapter 1 is SYS265-A-WAN and Network Adapter 2 to SYS265-02-LAN-sys265-group8 (What ever your LAN is)
 
