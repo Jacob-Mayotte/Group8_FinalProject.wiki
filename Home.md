@@ -1,5 +1,5 @@
 Welcome to the SYSAdmin265 Final Project wiki!
-
+NOTE THE FIRST STEP WE TOOK WAS WIRING ALL OF THE BOXES ON VSPHERE TO OUR NETWORK LAN ADAPTER
 Wiki Directory 
 *
 *
