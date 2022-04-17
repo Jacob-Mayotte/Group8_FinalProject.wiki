@@ -97,3 +97,11 @@ DNS Records
 1. open the DNS application
 
 2. go to forward lookup zones under your domain and add a new A record for fw01-final, dc01-final, wks01-final, dc02-final, and wks02-final.
+
+# DHCP01 & 02: 
+
+For these CentOS 7 machines we used nmtui to network them
+
+1. First login to the boxes with username: root and password: Ch@mpl@1n!22
+2. Once you are in the box navigate to nmtui with: nmtui
+3. Once inside nmtui add the appropriate configs, don't forget the CIDR notation at the end of IP address either! [Network Configurations ](https://github.com/Jacob-Mayotte/Group8_FinalProject/wiki/DHCP-1-&-2)
