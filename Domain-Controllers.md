@@ -12,3 +12,5 @@
 - Gateway: 172.16.1.2
 - hostname: dc02-final
 - DNS Server: 172.16.1.13
+
+Directions on how to set up redundant ADDS: https://github.com/Jacob-Mayotte/Group8_FinalProject/wiki/Build-Document#domain-controllers  
