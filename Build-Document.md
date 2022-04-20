@@ -80,7 +80,7 @@ A window will appear requesting you to reply with the domain's admins credential
 
 6. From here add the "AD DS and AD LDS Tools", "DHCP Server Tools", "DNS Server Tools", and "File Services Tools" features.
 
-7. Lastely add the dc01-final server to the list of managed servers.
+7. Lastly add the dc01-final server to the list of managed servers. If it does not appear after the changes above are made you can search for the DNS server. In server manager toggle to the DNS server panel. Once there right click and add new server. Once the panel opens search for dc01-final. This should now be visible as a DNS on the left of the DNS manager panel. Now anytime you wanted to add DNS records + ptrs you must enter them under dc01-final. They will appear for dc02-final as well (Redundant ADDS). To add pointers select dc01 as the server and under forward lookup zones right click. Then select new host. Type in the appropriate address and hostname for desired box and add it. Once added enter reverse lookup zones still in DNS manager under dc01-final. Here reload the screen or just ensure that the reverse record for said box is there. 
 
 
 Domain Users
