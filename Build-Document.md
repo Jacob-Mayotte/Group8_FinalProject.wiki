@@ -109,3 +109,5 @@ For these CentOS 7 machines we used nmtui to network them
 3. Once inside nmtui add the appropriate configs, don't forget the CIDR notation at the end of IP address either! [Network Configurations ](https://github.com/Jacob-Mayotte/Group8_FinalProject/wiki/DHCP-1-&-2)
 
 Once your box is networked continue to set up the dhcp services on each box by following the steps in the link above^
+
+here is our test video as well for milestone 2's requirement: [Explanation of Redundant DHCP](https://drive.google.com/file/d/1kvtDShOgCfzDrsRrLSakba2GXzZtKnSz/view?usp=sharing)
