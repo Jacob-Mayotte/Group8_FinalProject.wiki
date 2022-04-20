@@ -28,6 +28,8 @@ This page will include the build for each system that was configured so far.
 
 3. Use the "Network and Sharing Center" under the control panel to set the IPv4 address of the system. (We used .100 .101 etc)
 
+4. Return to the menu where hostname was set, join domain. **(DC and MGMT should be set up prior to domain join & a domain admin account is required)**
+
 
 # **Domain Controllers**
 DC 1: 
