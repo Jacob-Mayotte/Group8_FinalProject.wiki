@@ -1,1 +1,1 @@
-[INSERT PLANTTEXT DIagram]
+![](https://cdn.discordapp.com/attachments/959104752367579139/966404091150475334/unknown.png)
