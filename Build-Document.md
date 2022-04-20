@@ -2,7 +2,7 @@ This page will include the build for each system that was configured so far.
 
 
 
-# **Firewall**
+# **Firewall** [FW Configs](https://github.com/Jacob-Mayotte/Group8_FinalProject/wiki/FW01)
 
 1.Wire firewall so that Network Adapter 1 is SYS265-A-WAN and Network Adapter 2 to SYS265-02-LAN-sys265-group8 (What ever your LAN is)
 
@@ -20,7 +20,7 @@ This page will include the build for each system that was configured so far.
 
 7.Set primary DNS to 8.8.8.8 and make sure to uncheck the box for "Block RFC1918 Private Networks"
 
-# **Workstations**
+# **Workstations** [Configs for WKS's ](https://github.com/Jacob-Mayotte/Group8_FinalProject/wiki/Workstations)
 
 1. Wire workstation so that the network adapter in on the LAN.
 
@@ -66,7 +66,7 @@ The DNS server should end in .13 not .12 which reflects back to DC02-finals IP a
 A window will appear requesting you to reply with the domain's admins credentials. Enter the admin password for DC2 and then press Y for Yes. If this is successfully performed you should have redundant AD services. 
 
 
-# **Server Manager (MGMT)**
+# **Server Manager (MGMT)** [Configs for MGMT01](https://github.com/Jacob-Mayotte/Group8_FinalProject/wiki/MGMT01)
 
 1. Once you log in to the server manager open command prompt and run sconfig
 
