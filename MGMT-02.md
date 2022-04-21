@@ -18,6 +18,7 @@ Hostname: mgmt02-final
 1. Once logged in create a new sudo user (in our case it is deployer)
 
 2. Create a netplan to configure the server 
+
 ![image](https://user-images.githubusercontent.com/70865313/164354003-fec06b8c-e31d-4081-bfd8-cbd7afa0f14d.png)
 
 3.
