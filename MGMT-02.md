@@ -19,8 +19,10 @@ Hostname: mgmt02-final
 
 2. Create a netplan to configure the server 
 
+(Here is ours)
+
 ![image](https://user-images.githubusercontent.com/70865313/164354003-fec06b8c-e31d-4081-bfd8-cbd7afa0f14d.png)
 
-3.
+3. Now that you have an IP added the server to DNS in your MGMT01
 
-4.
+4. Install Ansible with this command `sudo apt install ansible sshpass python3-paramiko`
