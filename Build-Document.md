@@ -2,7 +2,8 @@ This page will include the build for each system that was configured so far.
 
 [Network Topology ](https://github.com/Jacob-Mayotte/Group8_FinalProject/wiki/Network-Topology)
 
-# **Firewall** [FW Configs](https://github.com/Jacob-Mayotte/Group8_FinalProject/wiki/FW01)
+# **Firewall** 
+[FW Configs](https://github.com/Jacob-Mayotte/Group8_FinalProject/wiki/FW01)
 
 1.Wire firewall so that Network Adapter 1 is SYS265-A-WAN and Network Adapter 2 to SYS265-02-LAN-sys265-group8 (What ever your LAN is)
 
