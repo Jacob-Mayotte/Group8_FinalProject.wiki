@@ -33,3 +33,15 @@ Now sense the servers are both added into server manager and are in the domain w
 2. For folder targets press add. Add the shares we created earlier, \\DFS1-FINAL\dfs1 & \\DFS2-Final\dfs2. Press 'ok'. 
 
 3. An alert will appear instructing you to create a replication group to sync the target folders (\\DFS1-FINAL\dfs1 & \\DFS2-Final\dfs2). Press 'yes'. The replication wizard panel will appear, if the name is not: final.local\dfsshare\1PugLife change it. Under Replication Eligibility make sure both dfs1 and 2 are in the replication group. The primary member should be DFS1-final. Create the replication. To check if this worked correctly go to namespaces -->\\final.local.dfsshare-->1PugLife then select the replication tab. You should see both DFS1-final and DFS2-final.
+
+# Firewall Alterations: 
+1. Go to WKS1-final. Open the command prompt. To create a Group policy later to meet the project requirements (RDP between workstations) we have to open a firewall port. To do this run: netsh advfirewall firewall add rule name= "Inbound Rule for RDP Port 3389" dir=in action=allow protocol=TCP localport=3389
+2. The shell should respond with: 'ok'. 
+3. Repeat steps 1 and 2 on WKS2-final.
+This will benefit us later for the RDP requirement. 
+
+# Creating Organizational Unit's: 
+- On mgtm01 open search and type: Active Directory Users and Computers and select the app. Once it opens select the dropdown next to final.local. click on 'final.local' and right click in the panel t and navigate to new... Then select Organizational Unit. Name this: 'Workstations'. Go to Computers under final.local and right click on wks1 and select move. Move this workstation to the org unit you just created. Move wks2 in workstations as well.
+
+With all of these changes applied, we can proceed to fulfilling the Group Policy Management requirements. 
+
