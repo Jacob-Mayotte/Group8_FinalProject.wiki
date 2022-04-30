@@ -54,4 +54,15 @@ With all of these changes applied, we can proceed to fulfilling the Group Policy
 6. Inside the new panel there are three different options with select bubbles next to them.  Select, 'Enabled'. Now press 'apply' and then 'ok'. 
 7. Go to wks01-final and open cmd prompt. Run the command: gpupdate /force 
 Then reboot the machine. Repeat this step on wks02-final. Now restart both workstations.
-8. Ensure this worked by trying to RDP into WKS02-final from WKS01-final. 
+8. Ensure this worked by trying to RDP into WKS02-final from WKS01-final. We have now fulfilled RVTM # 9. The firewall alternations earlier on the workstations is paying off now.
+
+# GPM for Corporate Wallpaper: 
+Now to fulfill RVTM # 8 GPO Wallpaper
+1. On mgmt01-final download a jpeg image. This will be your Corporate wallpaper. Name it 'Corporate1'. Save it to your file share AS A JPG. In this case: //final.local/dfsshare/1PugLife
+2. Open active directory users and computers by searching for it on mgmt01-final. Construct a new organizational unit just like we did before - name it: 'Corporate Wallpaper'
+3. Now we have to move mgmt01-final into the new OU we just made; 'corporate wallpaper'. Then add the 'Workstations' OU into the 'Corporate Wallpapers' OU. This still allows for RDP to be enabled between workstations but not mgmt01.
+4. Next open group policy management editor on mgmt01-final. Right click on the Corporate Wallpaper OU just made. Select 'Create a GPO in this domain, Link it here'. Name it Corporate Wallpaper. Press ok.
+5. We can edit the GPO by right clicking the Corporate wallpaper GPO and selecting edit. Navigate to User Configuration --> Policies --> Administrative Templates --> Desktop --> Desktop
+6. Right click on 'Desktop Wallpaper' and click edit. On the bottom left under wallpaper name enter the path: \\final.local\dfsshare\1PugLife\Corporate1.jpg
+7. Make sure to set this to enabled before hitting apply then ok. 
+8. We want this to apply to the computers we specified instead of the users. To do this navigate to Computer Configuration --> Policies --> Administrative Templates --> System --> Group Policy. Next right click on "Configure user Group Policy loopback processing mode" and click "Edit" Once the panel opens select 'enabled' and make sure the Mode is set to: Replace. Click apply then ok. 
