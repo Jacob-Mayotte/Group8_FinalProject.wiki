@@ -1,6 +1,6 @@
 Below are the configurations for the DFS 1 & 2 machines: 
 
-#Networking#
+#Networking
 - DNS Hostname: dfs1-final (dfs2 for the second machine)
 - Domain: final.local 
 - IP Address: 172.16.1.80 (.81 for the second machine, so: 172.16.1.81)
