@@ -32,5 +32,4 @@ Now sense the servers are both added into server manager and are in the domain w
 
 2. For folder targets press add. Add the shares we created earlier, \\DFS1-FINAL\dfs1 & \\DFS2-Final\dfs2. Press 'ok'. 
 
-3. An alert will appear instructing you to create a replication group to sync the target folders (\\DFS1-FINAL\dfs1 & \\DFS2-Final\dfs2). Press 'yes'. 
-
+3. An alert will appear instructing you to create a replication group to sync the target folders (\\DFS1-FINAL\dfs1 & \\DFS2-Final\dfs2). Press 'yes'. The replication wizard panel will appear, if the name is not: final.local\dfsshare\1PugLife change it. Under Replication Eligibility make sure both dfs1 and 2 are in the replication group. The primary member should be DFS1-final. Create the replication. To check if this worked correctly go to namespaces -->\\final.local.dfsshare-->1PugLife then select the replication tab. You should see both DFS1-final and DFS2-final.
