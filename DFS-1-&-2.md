@@ -43,5 +43,15 @@ This will benefit us later for the RDP requirement.
 # Creating Organizational Unit's: 
 - On mgtm01 open search and type: Active Directory Users and Computers and select the app. Once it opens select the dropdown next to final.local. click on 'final.local' and right click in the panel t and navigate to new... Then select Organizational Unit. Name this: 'Workstations'. Go to Computers under final.local and right click on wks1 and select move. Move this workstation to the org unit you just created. Move wks2 in workstations as well.
 
-With all of these changes applied, we can proceed to fulfilling the Group Policy Management requirements. 
+With all of these changes applied, we can proceed to fulfilling the Group Policy Management RDP requirements. 
 
+# GPM for RDP: 
+1. Open Group Policy Management by searching for it in mgmt01-final
+2. Right click on the Org unit previously made (Workstations), and select 'Create a GPO in this domain and link in here'. Name it "RDP Workstation Policy" and press ok. 
+3. Now right click the RDP workstation policy previously made and select edit. 
+4. Navigate to Computer Configuration --> Policies --> Administrative Templates --> Windows Components --> Remote Desktop Services --> Remote Desktop Session Host --> Connections
+5. Right click on 'Allow users to connect remotely by using Remote Desktop Services' and select, 'edit'. 
+6. Inside the new panel there are three different options with select bubbles next to them.  Select, 'Enabled'. Now press 'apply' and then 'ok'. 
+7. Go to wks01-final and open cmd prompt. Run the command: gpupdate /force 
+Then reboot the machine. Repeat this step on wks02-final. Now restart both workstations.
+8. Ensure this worked by trying to RDP into WKS02-final from WKS01-final. 
