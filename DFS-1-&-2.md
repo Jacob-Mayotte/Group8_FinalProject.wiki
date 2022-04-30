@@ -1,10 +1,17 @@
-Below are the configurations for the DFS 1 & 2 machines: 
+All of the networking configurations were immediately performed, directly after logging on the first time and setting a new password.
 
+Below are the networking configurations for the DFS 1 & 2 machines: 
+All these can be set using: 'sconfig'
 # Networking
 - DNS Hostname: dfs1-final (dfs2 for the second machine)
-- Domain: final.local 
-- IP Address: 172.16.1.80 (.81 for the second machine, so: 172.16.1.81)
+- Domain: final.local (Select domain, not workgroup)
+- IP Address: 172.16.1.80 (.81 for the second machine, so: 172.16.1.81) (static IP's)
 - Default Gateway: 172.16.1.2
 - DNS Server: 172.16.1.12 & Alternate DNS Server: 172.16.1.13
 
-# Set Up
+Once done setting these network addresses and what not, you will restart the boxes. To ensure they are correctly added to the domain, navigate to mgmt01 and under all servers in server manager, select manage. Then select add server. Once the add server window shows up type in each dfs hostname, searching for both and adding them to the servers. This means they are in the domain as well. 
+
+# DFS Configurations: 
+Now sense the servers are both added into server manager and are in the domain we can make the box's function as expected.  
+1. Under server manager in mgmt01 select manage, then add roles and features. Select dfs1-final. Then select add role and features. For the server roles make sure to add; File Server. Click next. Then when in features click next. Check 'restart destination server automatically if required' and click install. 
+2. Repeat step 1 but for dfs2-final. 
