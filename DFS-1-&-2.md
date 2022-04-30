@@ -66,3 +66,8 @@ Now to fulfill RVTM # 8 GPO Wallpaper
 6. Right click on 'Desktop Wallpaper' and click edit. On the bottom left under wallpaper name enter the path: \\final.local\dfsshare\1PugLife\Wallpaper.jpg
 7. Make sure to set this to enabled before hitting apply then ok. 
 8. We want this to apply to the computers we specified instead of the users. To do this navigate to Computer Configuration --> Policies --> Administrative Templates --> System --> Group Policy. Next right click on "Configure user Group Policy loopback processing mode" and click "Edit" Once the panel opens select 'enabled' and make sure the Mode is set to: Replace. Click apply then ok. 
+9. Now navigate to MGMT01-final, wks01-final, wks02-final and on each box open up cmd prompt and run: gpupdate /force. Log off of the machines and log back in. You should see the corporate wallpaper for 1PugLife. 
+
+# GPM for setting user home directories: 
+
+# GPM for Roaming Profiles: 
