@@ -63,6 +63,6 @@ Now to fulfill RVTM # 8 GPO Wallpaper
 3. Now we have to move mgmt01-final into the new OU we just made; 'corporate wallpaper'. Then add the 'Workstations' OU into the 'Corporate Wallpapers' OU. This still allows for RDP to be enabled between workstations but not mgmt01.
 4. Next open group policy management editor on mgmt01-final. Right click on the Corporate Wallpaper OU just made. Select 'Create a GPO in this domain, Link it here'. Name it Corporate Wallpaper. Press ok.
 5. We can edit the GPO by right clicking the Corporate wallpaper GPO and selecting edit. Navigate to User Configuration --> Policies --> Administrative Templates --> Desktop --> Desktop
-6. Right click on 'Desktop Wallpaper' and click edit. On the bottom left under wallpaper name enter the path: \\final.local\dfsshare\1PugLife\Corporate1.jpg
+6. Right click on 'Desktop Wallpaper' and click edit. On the bottom left under wallpaper name enter the path: \\final.local\dfsshare\1PugLife\Wallpaper.jpg
 7. Make sure to set this to enabled before hitting apply then ok. 
 8. We want this to apply to the computers we specified instead of the users. To do this navigate to Computer Configuration --> Policies --> Administrative Templates --> System --> Group Policy. Next right click on "Configure user Group Policy loopback processing mode" and click "Edit" Once the panel opens select 'enabled' and make sure the Mode is set to: Replace. Click apply then ok. 
