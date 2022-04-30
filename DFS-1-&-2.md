@@ -13,8 +13,8 @@ Once done setting these network addresses and what not, you will restart the box
 
 # DFS Configurations: 
 Now sense the servers are both added into server manager and are in the domain we can make the box's function as expected.  
-1. Under server manager in mgmt01 select manage, then add roles and features. Select dfs1-final. Then select add role and features. For the server roles make sure to add; File Server. Click next. Then when in features click next. Check 'restart destination server automatically if required' and click install. 
-2. Once the dfs machine starts again - navigate back to mgmt01-final. In the server manager right click dfs1-final. Then select, 'computer management.' In cpu management go to shared folders and create a share named 'dfs1' with the folder path of C:\dfs1. Then make sure to designate permissions allowing domain admins full access and others read-only.  
-3. Repeat step 1 & 2 but for dfs2-final.Make sure to change anything involving the hostname to DFS2-final. 
+1. Under server manager in mgmt01 select manage, then add roles and features. Select dfs1-final. Then select add role and features. For the server roles make sure to add; File Server & DFS Replication server role. Click next. Then when in features click next. Check 'restart destination server automatically if required' and click install. 
+2. Once the dfs1 machine starts again - navigate back to mgmt01-final. In the server manager right click dfs1-final. Then select, 'computer management.' In cpu management go to shared folders and create a share named 'dfs1' with the folder path of C:\dfs1. Then make sure to designate permissions allowing domain admins full access and others read-only.  
+3. Repeat step 1 & 2 but for dfs2-final.Make sure to change anything involving the hostname to DFS2-final (Paths, Names, etc). 
 4. Ensure these shares are accessible by logging in with a user on wks01 and trying to access through PowerShell with: \\dfs1-final\dfs1\ & \\dfs2-final\dfs2\. You shouldn't be able to because of the permissions! Now try with your AD named adm account and you should be able to echo some text files with PowerShell
-
+5. Now to install roles and features onto mgmt01. For roles install: DFS Namespace & DFS Replication for file and storage services. Then for features: Install the DFS management tools feature (Remote Server Adm Tools --> Role Adm Tools --> File Services tools)
