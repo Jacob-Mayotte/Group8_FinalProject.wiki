@@ -14,4 +14,7 @@ Once done setting these network addresses and what not, you will restart the box
 # DFS Configurations: 
 Now sense the servers are both added into server manager and are in the domain we can make the box's function as expected.  
 1. Under server manager in mgmt01 select manage, then add roles and features. Select dfs1-final. Then select add role and features. For the server roles make sure to add; File Server. Click next. Then when in features click next. Check 'restart destination server automatically if required' and click install. 
-2. Repeat step 1 but for dfs2-final. 
+2. Once the dfs machine starts again - navigate back to mgmt01-final. In the server manager right click dfs1-final. Then select, 'computer management.' In cpu management go to shared folders and create a share named 'dfs1' with the folder path of C:\dfs1. Then make sure to designate permissions allowing domain admins full access and others read-only.  
+3. Repeat step 1 & 2 but for dfs2-final.Make sure to change anything involving the hostname to DFS2-final. 
+4. 
+
