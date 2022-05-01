@@ -9,9 +9,9 @@
 | 5| MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure. Your domain should be your groupname.local. Join all Windows systems to the domain and at least one of your Linux systems.	  | 5| [Test Video](https://drive.google.com/file/d/1dsorZdAbksH1tEclIlNiZ8vJwUnzWwuQ/view?usp=sharing) |
 | 6| Create an AD security group called Linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements).	  | 6| Content Cell  |
 | 7| Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)	  | 7| Content Cell  |
-| 8| Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.  | 8| Content Cell  |
-| 9| Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.	  | 9| Content Cell  |
-| 10| Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.	 | 10| Content Cell |
+| 8| Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.  | 8| [Test Video](https://drive.google.com/file/d/1eebuHQ2YgfiR3PLt63Ty3aFzuKVzJWfV/view?usp=sharing)|
+| 9| Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.	  | 9| [Test Video](https://drive.google.com/file/d/1eebuHQ2YgfiR3PLt63Ty3aFzuKVzJWfV/view?usp=sharing)  |
+| 10| Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.	 | 10| [Test Video](https://drive.google.com/file/d/1eebuHQ2YgfiR3PLt63Ty3aFzuKVzJWfV/view?usp=sharing) |
 | 11| Use Ansible to install an apt-package.	 | 11| Content Cell |
 | 12| Use Ansible to install a yum package.	 | 12| Content Cell |
 | 13| Use Ansible to add a new Linux local user can be an SSH user or one with a password.	 | 13| Content Cell |
