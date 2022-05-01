@@ -97,7 +97,9 @@ Domain Users
 4. Add the admin user to he domain Admins Group
 
 
-DNS Records
+DNS Configurations: 
+
+Records
 
 1. open the DNS application
 
@@ -145,7 +147,7 @@ here is our test video as well for milestone 2's requirement: [Explanation of Re
 
 
 
-1. To first enable SSH from MGMT02 to the desired devicecreate a private key on MGMT02 with the `ssh-keygen` command
+1. To first enable SSH from MGMT02 to the desired device create a private key on MGMT02 with the `ssh-keygen` command
 
 2. Make sure that you create a sudo user on the system that you are connecting to with the same name and password as the one you made on MGMT02 (deployer) 
 
