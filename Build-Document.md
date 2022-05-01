@@ -13,6 +13,8 @@ This page will include the build for each system that was configured so far.
 
 4.Set LAN ip to 172.16.1.2, set subnet bit count to 24, and say no to any other settings.
 
+**pfsense**
+
 --Come back once wks01 is up and running
 
 5.Open the pfsense webgui from wks01 by entering the firewall's LAN IP
