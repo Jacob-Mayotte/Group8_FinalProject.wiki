@@ -12,7 +12,7 @@
 | 8| Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.  | 8| [Test Video](https://drive.google.com/file/d/1eebuHQ2YgfiR3PLt63Ty3aFzuKVzJWfV/view?usp=sharing)|
 | 9| Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.	  | 9| [Test Video](https://drive.google.com/file/d/1eebuHQ2YgfiR3PLt63Ty3aFzuKVzJWfV/view?usp=sharing)  |
 | 10| Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.	 | 10| [Test Video](https://drive.google.com/file/d/1eebuHQ2YgfiR3PLt63Ty3aFzuKVzJWfV/view?usp=sharing) |
-| 11| Use Ansible to install an apt-package.	 | 11| Content Cell |
+| 11| Use Ansible to install an apt-package.	 | 11| [Test Video](https://drive.google.com/file/d/1djIBzTCmqI31x1uRypqAcPOdLLLi0fkl/view?usp=sharing)|
 | 12| Use Ansible to install a yum package.	 | 12| [Test Video](https://drive.google.com/file/d/1GobBHI2D0OwrCnkAzbxQ4rxOifSGfSwm/view?usp=sharing)|
-| 13| Use Ansible to add a new Linux local user can be an SSH user or one with a password.	 | 13| Content Cell |
-| 14| Use Ansible to add a new Windows domain user.	 | 14| Content Cell |
+| 13| Use Ansible to add a new Linux local user can be an SSH user or one with a password.	 | 13| [Test Video](https://drive.google.com/file/d/1_0tPS2c26m_xLsk4_0AxcofXyGVOAHSz/view?usp=sharing)|
+| 14| Use Ansible to add a new Windows domain user.	 | 14| [Test Video](https://drive.google.com/file/d/1Cphw5JB279N4U8_Tpjfm8JB2r0duUD5r/view?usp=sharing)|
