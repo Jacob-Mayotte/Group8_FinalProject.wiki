@@ -68,6 +68,13 @@ Now to fulfill RVTM # 8 GPO Wallpaper
 8. We want this to apply to the computers we specified instead of the users. To do this navigate to Computer Configuration --> Policies --> Administrative Templates --> System --> Group Policy. Next right click on "Configure user Group Policy loopback processing mode" and click "Edit" Once the panel opens select 'enabled' and make sure the Mode is set to: Replace. Click apply then ok. 
 9. Now navigate to MGMT01-final, wks01-final, wks02-final and on each box open up cmd prompt and run: gpupdate /force. Log off of the machines and log back in. You should see the corporate wallpaper for 1PugLife. 
 
-# GPM for setting user home directories: 
-
-# GPM for Roaming Profiles: 
+# GPM for setting user home directories & Roaming Profiles: 
+1. Go to server manager and open up file and storage shares. Make sure there are two folders named: Userprofiles and UserFolders. 
+2. Edit the permissions so the correct users are being targeted. Everyone = Full Control. System = Full Control. Admins = Full control. Do this for both folders. 
+3. Once done open Group Policy Management
+4. Right click on the domain final.local and create a new gpo and link it here.
+5. Edit it and click user configs --> Policies --> Windows Settings --> Folder Redirection --> Right-click AppData(Roaming and choose properties).
+6. For the target field select: Create a folder for each user under the root path
+7. set the root path to the share made earlier.
+8. Go on each computer (mgmt,wks 1 & 2) and run: gpupdate /force
+9. Now navigate to your network share where you should be able to view the different directories and roaming profiles. 
