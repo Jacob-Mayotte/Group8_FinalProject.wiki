@@ -45,6 +45,24 @@
 
 - It then creates a home directory for the new user with the `createhome:` field being set to yes and the home field being set to `home: /home/(user)`
 
+- This is run with the `ansible-playbook -i inventory.txt roles/user.txt` command
+
 ![Linux User playbook](https://i.postimg.cc/fLTnXf8B/Linux-User.png)
+
+**Windows User Playbook**
+
+- This playbook is user to create a new windows user and connects directly to dc01 in order to add it to the AD.
+
+- This is done with the `win_domain_user:` method 
+
+- `upn:` or user principle name is where you essentially put the new users username followed by your domain.
+
+- Unlike with linux you are able to directly set the password for windows.
+
+- This playbook adds the new User to the Users group but you can change it to anything including the Domain Admins group.
+
+- Also allows you to set a name, firstname, and lastname for the user
+
+- This is run with the command `ansible-playbook -i inventory.txt roles/winuser.yml -u Administrator --ask-pass`
 
 ![Windows User playbook](https://i.postimg.cc/TwHSbML3/winuser.png)
