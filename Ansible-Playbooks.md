@@ -43,6 +43,7 @@
 
      - Lastly you put this encrypted password into the password: field in the playbook which will make the decrypted version of the password be the real password for the new account made.
 
+- It then creates a home directory for the new user with the `createhome:` field being set to yes and the home field being set to `home: /home/(user)`
 
 ![Linux User playbook](https://i.postimg.cc/fLTnXf8B/Linux-User.png)
 
