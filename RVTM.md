@@ -13,6 +13,6 @@
 | 9| Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.	  | 9| [Test Video](https://drive.google.com/file/d/1eebuHQ2YgfiR3PLt63Ty3aFzuKVzJWfV/view?usp=sharing)  |
 | 10| Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.	 | 10| [Test Video](https://drive.google.com/file/d/1eebuHQ2YgfiR3PLt63Ty3aFzuKVzJWfV/view?usp=sharing) |
 | 11| Use Ansible to install an apt-package.	 | 11| Content Cell |
-| 12| Use Ansible to install a yum package.	 | 12| Content Cell |
+| 12| Use Ansible to install a yum package.	 | 12| [Test Video](https://drive.google.com/file/d/1GobBHI2D0OwrCnkAzbxQ4rxOifSGfSwm/view?usp=sharing)|
 | 13| Use Ansible to add a new Linux local user can be an SSH user or one with a password.	 | 13| Content Cell |
 | 14| Use Ansible to add a new Windows domain user.	 | 14| Content Cell |
