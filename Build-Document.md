@@ -142,6 +142,11 @@ here is our test video as well for milestone 2's requirement: [Explanation of Re
 
 8. Now create a file named inventory.txt, this is where you are gonna store the names of all devices that are being managed by this server.
 
+
+[**Ansible Playbooks**](https://github.com/Jacob-Mayotte/Group8_FinalProject/wiki/Ansible-Playbooks)
+
+
+
 # **Docker / Mediawiki**
 ***
 
