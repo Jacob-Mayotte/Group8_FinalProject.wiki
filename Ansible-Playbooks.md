@@ -1,6 +1,10 @@
+# **inventory.txt**
+
+![Inventory.txt](https://i.postimg.cc/Wpw8xPbF/inventory.png)
+
 # **Ansible Playbooks**
 
-
+Here is our playbook that will install Java to anything within the Java group in our inventory.txt
 
 ![java playbook](https://i.postimg.cc/9f0Y74Gy/java.png)
 
