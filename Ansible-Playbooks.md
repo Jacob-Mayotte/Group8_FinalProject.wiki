@@ -26,6 +26,24 @@
 
 ![git playbook](https://i.postimg.cc/Pxfy5pPG/Screenshot-2022-05-01-204518.png)
 
+**Linux User Playbook**
+
+- This playbook creates a new ssh user for any of the boxes in our centos group.
+
+- This is done through the ansible.builtin.user method which allows you to create a new user through ansible.
+
+- Each user has a unique uid so that needs to be changed for each use, in the case Joe has a uid of 1043
+
+- This adds the user to the wheel group allowing them access to sudo
+
+- The password needs to be encrypted as Ansible does not allow you to create new linux users if the password as not been encrypted
+
+     - We encrypted the password by first installing whois by running `apt install whois`
+     - Once whois is installed we ran the command `mkpasswd --method=sha-512` which then asked for the password we would like to encrypt before encrypting it and giving us the newly encrypted password.
+
+     - Lastly you put this encrypted password into the password: field in the playbook which will make the decrypted version of the password be the real password for the new account made.
+
+
 ![Linux User playbook](https://i.postimg.cc/fLTnXf8B/Linux-User.png)
 
 ![Windows User playbook](https://i.postimg.cc/TwHSbML3/winuser.png)
