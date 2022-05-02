@@ -4,7 +4,7 @@
 
 # **Ansible Playbooks**
 
-Here is our playbook that will install Java to anything within the Java group in our inventory.txt
+Here is our playbook that will install Java to anything within the Java group in our inventory.txt, this is done through yum
 
 ![java playbook](https://i.postimg.cc/9f0Y74Gy/java.png)
 
