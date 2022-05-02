@@ -142,6 +142,31 @@ here is our test video as well for milestone 2's requirement: [Explanation of Re
 
 8. Now create a file named inventory.txt, this is where you are gonna store the names of all devices that are being managed by this server.
 
+**Docker / Mediawiki**
+**Docker Install**
+1. Confirm system is wired correctly
+
+2.  Apply network configuration listed on Docker Tab
+
+3. Update preexisting list of packages using: `sudo apt update`
+
+4. Install perquisite packages to allow use over HTTPS: `sudo apt install apt-transport-https ca-certificates curl software-properties-common`
+5. Next, obtain the GPG key for Docker’s official repository: `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+6. Now, add Docker’s repository to APT sources: `sudo add-apt-repository “deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable”`
+7. Update package database with the packages from the recently added repo: `sudo apt update`
+8. Install docker: `sudo apt install docker-ce`
+9. Test Docker’s functionality `docker run hello-world`
+**Arch Linux Container**
+1.	Download the newest release (In our case it was 1.27.4) using `sudo curl -L https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m) -o /usr/local/bin/docker-compose`
+2.	To make sure we are able to use the docker-compose command run the following to change permissions: `sudo chmod +x /usr/local/bin/docker-compose
+**Docker Web Application**
+1.	`Docker run -d -P training/webapp pyton app.py`
+2.	To verify port activity use `docker-compose ps`
+**MediaWiki installation**
+1.	To create a new container for mediawiki on both system port 80 and the container’s port 80 use: `docker run -d –name=mediawiki -p 80:80 linuxconfig/mediawiki
+2.	A new database should be created using: `docker exec -it mediawiki mysqladmin -uadmin -ppass create (insert name here) `
+
+
 
 **Connecting Other Systems (Linux)**
 
