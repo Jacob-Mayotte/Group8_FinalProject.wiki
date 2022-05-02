@@ -20,7 +20,7 @@
 
 -This Will always download the latest version of git.
 
--Has to become sudo in order to do this as seen with `become: yes`
+-Has to become sudo in order to do this as seen with `become: True`
 
 -Can be run by typing `ansible-playbook -i inventory.txt roles/git.yml` as long as you are in the ansible directory
 
